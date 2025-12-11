@@ -1,0 +1,25 @@
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database Connection Settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/student_db</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">aditya7838</property>
+
+        <!-- Hibernate Dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Show SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Auto create/update tables -->
+
+        <!-- Mapping Class -->
+         <mapping class="Hibernate.SMS.Student"/>
+
+        
+    </session-factory>
+</hibernate-configuration>
